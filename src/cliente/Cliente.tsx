@@ -99,7 +99,7 @@ export default function Cliente() {
 
   return (
     <div className="tela">
-      {passo < 4 && <Topo acao={passo > 1 && passo < 4 && <button className="btn-voltar" onClick={() => { setErro(''); setPasso(passo - 1) }}>Voltar</button>}>
+      {passo < 4 && <Topo acao={passo === 1 ? <a className="btn-voltar" href="/">Início</a> : passo < 4 && <button className="btn-voltar" onClick={() => { setErro(''); setPasso(passo - 1) }}>Voltar</button>}>
         <div className="grade g4" style={{ gap: 6 }} aria-hidden="true">
           {[1, 2, 3, 4].map((n) => <div key={n} style={{ height: 5, borderRadius: 3, background: n <= passo ? 'var(--ouro)' : 'rgba(255,255,255,.3)' }} />)}
         </div>
