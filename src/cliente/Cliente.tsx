@@ -8,7 +8,7 @@ import { DIAS_CURTOS, dataPorExtenso, diaDaSemana, diaDoMes, hojeISO, instante, 
 type Servico = { id: string; nome: string; preco_pix: number; duracao_min: number }
 type Meu = { id: string; inicio: string; servicos: string }
 
-const INSTAGRAM = 'https://www.instagram.com/flordemel.poa/'
+const INSTAGRAM = 'https://www.instagram.com/estudioflordemel/'
 
 export default function Cliente() {
   const [passo, setPasso] = useState(1)
@@ -205,7 +205,7 @@ export default function Cliente() {
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fcd48a" strokeWidth="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="#fcd48a" /></svg>
               Siga a gente no Instagram
             </a>
-            <span className="pequeno" style={{ textAlign: 'center' }}>@flordemel.poa</span>
+            <span className="pequeno" style={{ textAlign: 'center' }}>@estudioflordemel</span>
             <p className="pequeno" style={{ textAlign: 'center', margin: 0 }}>Para cancelar, use este mesmo link até 12 horas antes.</p>
           </>
         )}

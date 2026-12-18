@@ -76,7 +76,7 @@ h2 { margin: 0; font-size: 18px; font-weight: 700; color: var(--texto); }
 .linha { display: flex; justify-content: space-between; gap: 12px; }
 
 /* Tela inicial */
-.inicio-foto { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 35%; border-radius: 20px; display: block; }
+.inicio-foto { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 30%; border-radius: 20px; display: block; }
 .inicio-chamada { display: flex; flex-direction: column; gap: 6px; }
 .inicio-chamada h1 { font-size: 26px; line-height: 1.2; }
 .pessoa { display: flex; gap: 14px; align-items: center; }

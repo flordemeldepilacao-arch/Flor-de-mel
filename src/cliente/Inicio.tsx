@@ -2,11 +2,11 @@ import Topo from '../comum/Topo'
 
 const ENDERECO = 'Rua Açores, 57, Sala 302 · Passo d’Areia, Porto Alegre'
 const MAPA = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Rua Açores, 57, Porto Alegre - RS')
-const INSTAGRAM = 'https://www.instagram.com/flordemel.poa/'
+const INSTAGRAM = 'https://www.instagram.com/estudioflordemel/'
 
 const EQUIPE = [
-  { nome: 'Maria Brito', foto: '/equipe-maria.jpg', frase: 'Fundadora, mãe de dois filhos, gaúcha e apaixonada pela depilação.' },
-  { nome: 'Jéssica', foto: '/equipe-jessica.jpg', frase: 'Cuidado e delicadeza em cada atendimento.' },
+  { nome: 'Maria', foto: '/equipe-maria.jpg', frase: 'Fundadora e depiladora' },
+  { nome: 'Jéssica', foto: '/equipe-jessica.jpg', frase: 'Depiladora' },
 ]
 
 function Icone({ d }: { d: string }) {
@@ -22,11 +22,11 @@ export default function Inicio() {
     <div className="tela">
       <Topo />
       <main className="conteudo" style={{ gap: 22 }}>
-        <img className="inicio-foto" src="/foto-maria.jpg" alt="Maria Brito no estúdio Flor de Mel" />
+        <img className="inicio-foto" src="/foto-maria.jpg" alt="Maria no estúdio Flor de Mel" />
 
         <section className="inicio-chamada">
-          <h1>Depilação com cera, com carinho e sem pressa</h1>
-          <p className="dica">Um espaço acolhedor no Passo d’Areia, em Porto Alegre. Escolha os serviços e marque seu horário em poucos toques.</p>
+          <h1>Sinta-se linda na sua própria pele.</h1>
+          <p className="dica">Depilação com cera no Passo d’Areia, feita com carinho para você sair leve, confiante e com a pele macia.</p>
         </section>
 
         <section style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
@@ -59,7 +59,7 @@ export default function Inicio() {
           </div>
           <div className="info">
             <Icone d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM17.5 6.5h0" />
-            <a className="link-roxo" href={INSTAGRAM} target="_blank" rel="noreferrer">@flordemel.poa</a>
+            <a className="link-roxo" href={INSTAGRAM} target="_blank" rel="noreferrer">@estudioflordemel</a>
           </div>
         </section>
       </main>
