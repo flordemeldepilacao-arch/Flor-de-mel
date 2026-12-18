@@ -104,7 +104,7 @@ export default function Cliente() {
         <div className="grade g4" style={{ gap: 6 }} aria-hidden="true">
           {[1, 2, 3, 4].map((n) => <div key={n} style={{ height: 5, borderRadius: 3, background: n <= passo ? 'var(--ouro)' : 'rgba(255,255,255,.3)' }} />)}
         </div>
-      </Topo>
+      </Topo>}
 
       <main className="conteudo">
         {meu && passo === 1 && (
