@@ -19,7 +19,7 @@ Definidas em `src/lib/horarios.ts` e conferidas de novo no banco, na função `a
 - Segunda a sábado, 8h20–12h00 e 13h40–18h10. Domingo fechado.
 - Duas clientes ao mesmo tempo (duas depiladoras). A cliente não escolhe com quem.
 - A duração é a soma dos serviços escolhidos, mais 5 minutos de preparo.
-- Horários oferecidos de 20 em 20 minutos, até 30 dias à frente.
+- Horários oferecidos de 15 em 15 minutos, até 30 dias à frente.
 - Cada celular só pode ter um horário marcado por vez.
 - Cliente bloqueada pela dona não consegue agendar pelo site.
 - Cancelar ou remarcar pelo site só até 12 horas antes.

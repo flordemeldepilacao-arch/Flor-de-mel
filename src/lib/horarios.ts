@@ -8,7 +8,7 @@ export const REGRAS = {
   ] as [number, number][],
   diasFechados: [0], // 0 = domingo
   capacidade: 2, // duas depiladoras atendendo ao mesmo tempo
-  passoMin: 20, // horários oferecidos de 20 em 20 minutos
+  passoMin: 15, // horários oferecidos de 15 em 15 minutos
   intervaloMin: 5, // limpeza e preparo entre clientes
   antecedenciaMaxDias: 30,
   cancelarAteHorasAntes: 12,
