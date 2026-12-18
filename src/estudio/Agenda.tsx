@@ -46,11 +46,11 @@ export default function Agenda() {
           const pct = Math.min(100, Math.round((q / DIA_CHEIO) * 100))
           return (
             <button key={d} className="chip" aria-pressed={sel === d} onClick={() => setSel(d)}
-              style={{ minHeight: 76, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2, padding: '6px 2px', background: sel === d ? '#efedf8' : '#fff', color: 'var(--texto)', borderColor: sel === d ? 'var(--roxo)' : '#e6dfc9' }}>
+              style={{ minHeight: 76, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2, padding: '6px 2px', background: sel === d ? 'var(--lilas)' : '#fff', color: 'var(--texto)', borderColor: sel === d ? 'var(--roxo)' : 'var(--borda)' }}>
               <span style={{ fontSize: 11 }}>{DIAS_CURTOS[diaDaSemana(d)]}</span>
               <strong style={{ fontSize: 19, lineHeight: 1 }}>{diaDoMes(d)}</strong>
               <span style={{ fontSize: 11, fontWeight: 600 }}>{ags ? `${q} cli.` : '…'}</span>
-              <span style={{ width: '80%', height: 5, borderRadius: 3, background: '#e6dfc9', overflow: 'hidden' }}>
+              <span style={{ width: '80%', height: 5, borderRadius: 3, background: 'var(--borda)', overflow: 'hidden' }}>
                 <span style={{ display: 'block', height: 5, width: pct + '%', background: pct >= 85 ? 'var(--roxo)' : 'var(--ouro)' }} />
               </span>
             </button>
