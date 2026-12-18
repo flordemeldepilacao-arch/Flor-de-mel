@@ -95,12 +95,11 @@ export default function Cliente() {
     setMeu(null)
   }
 
-  const rotulos = ['Passo 1 de 4 · Serviços', 'Passo 2 de 4 · Dia e horário', 'Passo 3 de 4 · Seus dados', 'Pronto!']
   const durTexto = duracao >= 60 ? `${Math.floor(duracao / 60)}h${duracao % 60 ? String(duracao % 60).padStart(2, '0') : ''}` : `${duracao} min`
 
   return (
     <div className="tela">
-      {passo < 4 && <Topo sub={rotulos[passo - 1]} acao={passo > 1 && passo < 4 && <button className="btn-voltar" onClick={() => { setErro(''); setPasso(passo - 1) }}>Voltar</button>}>
+      {passo < 4 && <Topo acao={passo > 1 && passo < 4 && <button className="btn-voltar" onClick={() => { setErro(''); setPasso(passo - 1) }}>Voltar</button>}>
         <div className="grade g4" style={{ gap: 6 }} aria-hidden="true">
           {[1, 2, 3, 4].map((n) => <div key={n} style={{ height: 5, borderRadius: 3, background: n <= passo ? 'var(--ouro)' : 'rgba(255,255,255,.3)' }} />)}
         </div>
@@ -131,10 +130,10 @@ export default function Cliente() {
                   <button key={s.id} className="item-servico" aria-pressed={on} onClick={() => { setSel(on ? sel.filter((x) => x !== s.id) : [...sel, s.id]); setHora(null) }}>
                     <span className="caixinha">{on && <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10" /></svg>}</span>
                     <span style={{ flex: 1, display: 'flex', flexDirection: 'column' }}>
-                      <span style={{ fontSize: 17, fontWeight: 700 }}>{s.nome}</span>
+                      <span style={{ fontSize: 17, fontWeight: 600 }}>{s.nome}</span>
                       <span className="pequeno">cerca de {s.duracao_min} min</span>
                     </span>
-                    <span style={{ fontSize: 17, fontWeight: 800, color: 'var(--texto)' }}>R$ {Number(s.preco_pix)}</span>
+                    <span style={{ fontSize: 17, fontWeight: 700, color: 'var(--roxo)' }}>R$ {Number(s.preco_pix)}</span>
                   </button>
                 )
               })}
@@ -215,8 +214,8 @@ export default function Cliente() {
       {passo < 3 && (
         <footer className="rodape">
           <div className="linha" style={{ alignItems: 'baseline' }}>
-            <span style={{ fontSize: 15, color: '#444' }}>{sel.length} {sel.length === 1 ? 'serviço' : 'serviços'} · {durTexto}</span>
-            <span style={{ fontSize: 20, fontWeight: 800, color: 'var(--texto)' }}>Total R$ {total}</span>
+            <span style={{ fontSize: 15, color: 'var(--texto-2)' }}>{sel.length} {sel.length === 1 ? 'serviço' : 'serviços'} · {durTexto}</span>
+            <span style={{ fontSize: 20, fontWeight: 700, color: 'var(--roxo)' }}>Total R$ {total}</span>
           </div>
           {passo === 1 ? (
             <button className="btn" disabled={sel.length === 0} onClick={() => { setErro(''); setPasso(2) }}>{sel.length ? 'Ver horários' : 'Escolha pelo menos 1 serviço'}</button>
