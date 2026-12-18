@@ -4,6 +4,7 @@
   --verde-bg: #dff3e4; --verde: #1d5e2e; --amarelo-bg: #fff0cc; --amarelo: #6b4d00; --vermelho-bg: #fde2e0; --vermelho: #8c1d18; --vermelho-forte: #b3261e;
 }
 * { box-sizing: border-box; }
+button, input, select, textarea { font: inherit; color: inherit; }
 html, body, #root { height: 100%; }
 body { margin: 0; background: var(--creme); color: var(--texto); font-family: 'Nunito Sans', system-ui, sans-serif; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
 button, input { font: inherit; }
