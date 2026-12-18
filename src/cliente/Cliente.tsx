@@ -130,7 +130,7 @@ export default function Cliente() {
                   <button key={s.id} className="item-servico" aria-pressed={on} onClick={() => { setSel(on ? sel.filter((x) => x !== s.id) : [...sel, s.id]); setHora(null) }}>
                     <span className="caixinha">{on && <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10" /></svg>}</span>
                     <span style={{ flex: 1, display: 'flex', flexDirection: 'column' }}>
-                      <span style={{ fontSize: 17, fontWeight: 600 }}>{s.nome}</span>
+                      <span style={{ fontSize: 16, fontWeight: 500 }}>{s.nome}</span>
                       <span className="pequeno">cerca de {s.duracao_min} min</span>
                     </span>
                     <span style={{ fontSize: 17, fontWeight: 700, color: 'var(--roxo)' }}>R$ {Number(s.preco_pix)}</span>

@@ -90,11 +90,11 @@ export default function Hoje({ eu, setVoltar }: { eu: Membro; setVoltar: (f: (()
           <>
             <strong style={{ fontSize: 16 }}>Como a cliente pagou?</strong>
             <div className="grade g2">
-              {FORMAS.map(([f, n]) => <button key={f} className="chip ouro" style={{ minHeight: 58, fontSize: 18, fontWeight: 800 }} aria-pressed={forma === f} onClick={() => setForma(f)}>{n}</button>)}
+              {FORMAS.map(([f, n]) => <button key={f} className="chip ouro" style={{ minHeight: 58, fontSize: 18, fontWeight: 700 }} aria-pressed={forma === f} onClick={() => setForma(f)}>{n}</button>)}
             </div>
             <div style={{ background: 'var(--roxo-escuro)', borderRadius: 16, padding: 14, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
               <span style={{ fontSize: 14, color: '#f3eedf' }}>{forma ? (cartao ? 'Valor para a maquininha' : 'Valor a receber') : 'Escolha a forma de pagamento'}</span>
-              <span style={{ fontSize: 44, fontWeight: 800, color: 'var(--ouro-claro)', lineHeight: 1.1 }}>{reais(total)}</span>
+              <span style={{ fontSize: 44, fontWeight: 700, color: 'var(--ouro-claro)', lineHeight: 1.1 }}>{reais(total)}</span>
             </div>
             {erro && <div className="aviso erro" role="alert">{erro}</div>}
             <button className="btn" disabled={!forma || salvando} onClick={pagar}>{salvando ? 'Salvando…' : forma ? 'Confirmar pagamento' : 'Escolha Pix, dinheiro ou cartão'}</button>
