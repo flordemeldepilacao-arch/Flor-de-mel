@@ -62,7 +62,7 @@ export default function Agenda() {
       <div className="cartao" style={{ padding: '4px 14px' }}>
         {!ags ? <div className="vazio">Carregando…</div> : doDia.length === 0 ? <div className="vazio">Nenhuma cliente marcada.</div> : doDia.map((a) => (
           <div key={a.id} style={{ display: 'flex', gap: 12, padding: '10px 0', borderBottom: '1px solid #f0ead8', fontSize: 15 }}>
-            <strong style={{ width: 48, flex: 'none', color: 'var(--roxo-escuro)' }}>{formatarHora(minutosLocais(a.inicio))}</strong>
+            <strong style={{ width: 48, flex: 'none', color: 'var(--texto)' }}>{formatarHora(minutosLocais(a.inicio))}</strong>
             <span style={{ display: 'flex', flexDirection: 'column' }}>
               <strong style={{ textDecoration: a.status === 'faltou' ? 'line-through' : undefined }}>{a.clientes.nome}</strong>
               <span className="pequeno">{a.agendamento_servicos.map((i) => i.servicos.nome).join(', ')}</span>

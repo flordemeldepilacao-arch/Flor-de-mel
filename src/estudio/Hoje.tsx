@@ -122,7 +122,7 @@ export default function Hoje({ eu, setVoltar }: { eu: Membro; setVoltar: (f: (()
         const feito = a.status === 'realizado' || a.status === 'faltou'
         return (
           <button key={a.id} onClick={() => abrir(a)} className="cartao" style={{ display: 'flex', gap: 12, textAlign: 'left', padding: 12, background: feito ? '#f6f4ee' : '#fff', width: '100%' }}>
-            <span style={{ width: 62, flex: 'none', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', borderRadius: 10, background: '#efedf8', color: 'var(--roxo-escuro)' }}>
+            <span style={{ width: 62, flex: 'none', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', borderRadius: 10, background: '#efedf8', color: 'var(--texto)' }}>
               <strong style={{ fontSize: 19 }}>{formatarHora(minutosLocais(a.inicio))}</strong>
               <span style={{ fontSize: 12 }}>{dur} min</span>
             </span>

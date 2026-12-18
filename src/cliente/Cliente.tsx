@@ -134,7 +134,7 @@ export default function Cliente() {
                       <span style={{ fontSize: 17, fontWeight: 700 }}>{s.nome}</span>
                       <span className="pequeno">cerca de {s.duracao_min} min</span>
                     </span>
-                    <span style={{ fontSize: 17, fontWeight: 800, color: 'var(--roxo-escuro)' }}>R$ {Number(s.preco_pix)}</span>
+                    <span style={{ fontSize: 17, fontWeight: 800, color: 'var(--texto)' }}>R$ {Number(s.preco_pix)}</span>
                   </button>
                 )
               })}
@@ -216,7 +216,7 @@ export default function Cliente() {
         <footer className="rodape">
           <div className="linha" style={{ alignItems: 'baseline' }}>
             <span style={{ fontSize: 15, color: '#444' }}>{sel.length} {sel.length === 1 ? 'serviço' : 'serviços'} · {durTexto}</span>
-            <span style={{ fontSize: 20, fontWeight: 800, color: 'var(--roxo-escuro)' }}>Total R$ {total}</span>
+            <span style={{ fontSize: 20, fontWeight: 800, color: 'var(--texto)' }}>Total R$ {total}</span>
           </div>
           {passo === 1 ? (
             <button className="btn" disabled={sel.length === 0} onClick={() => { setErro(''); setPasso(2) }}>{sel.length ? 'Ver horários' : 'Escolha pelo menos 1 serviço'}</button>
