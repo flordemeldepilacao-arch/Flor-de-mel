@@ -1,0 +1,10 @@
+{
+  // Site estático (Vite) servido como Worker com assets no Cloudflare.
+  "name": "flor-de-mel",
+  "compatibility_date": "2026-12-18",
+  "assets": {
+    "directory": "./dist",
+    // Qualquer rota (/agendar, /estudio...) cai no index.html do app.
+    "not_found_handling": "single-page-application"
+  }
+}

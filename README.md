@@ -8,7 +8,7 @@ cuida das clientes e, no caso da dona, acompanha o caixa e os gastos.
 
 | Peça | Ferramenta |
 |---|---|
-| Site (cliente e estúdio) | React + Vite + TypeScript, hospedado na Cloudflare Pages |
+| Site (cliente e estúdio) | React + Vite + TypeScript, hospedado na Cloudflare (Worker com assets, ver wrangler.jsonc) |
 | Banco, login por código e regras | Supabase (`supabase/migrations`) |
 | WhatsApp (confirmação, lembrete, código) | API oficial do WhatsApp (Meta), etapa seguinte |
 
