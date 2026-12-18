@@ -37,13 +37,12 @@ export default function Estudio() {
   if (estado !== 'dentro' || !eu) {
     return (
       <div className="tela">
-        <Topo sub="Acesso do estúdio" />
-        <main className="conteudo">
+        <main className="conteudo" style={{ paddingTop: 40 }}>
           {estado === 'carregando' && <div className="vazio">Carregando…</div>}
           {estado === 'fora' && (
             <>
-              <img src="/logo-full.png" alt="" style={{ width: 140, alignSelf: 'center' }} />
-              <h1>Entrar</h1>
+              <img src="/logo-full.png" alt="Flor de Mel Depilação" style={{ width: 170, alignSelf: 'center' }} />
+              <h1>Acesso do estúdio</h1>
               <p className="dica">Use o celular cadastrado no estúdio. Depois disso, o acesso fica salvo neste aparelho.</p>
               <EntrarComCelular onEntrou={carregar} />
             </>
